@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExploreWorld - Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="travel_recommendation.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">ExploreWorld</div>
+    <div class="nav-links">
+      <a href="travel_recommendation.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search destinations..." />
+      <button onclick="search()">Search</button>
+      <button onclick="clearResults()">Reset</button>
+    </div>
+  </nav>
+
+  <!-- Homepage Introduction -->
+  <header class="intro">
+    <h1>Welcome to ExploreWorld</h1>
+    <p>Discover breathtaking destinations, vibrant cultures, and unforgettable adventures.</p>
+    <div class="social-icons">
+      <a href="#" title="Facebook">📘</a>
+      <a href="#" title="Instagram">📸</a>
+      <a href="#" title="Twitter">🐦</a>
+    </div>
+  </header>
+
+  <!-- Results Section -->
+  <main id="results"></main>
+
+</body>
+</html>
